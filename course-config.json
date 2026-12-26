@@ -1450,31 +1450,29 @@
       "facilitator_notes": "Keep the discussion focused on strategic partnerships and ecosystem capability rather than contract management or procurement activities. The objective is to understand how external relationships contribute to strategy execution, organisational capability and long-term competitive advantage."
     },
     {
-      "id": "s110",
-      "type": "keypoints",
-      "title": "From Enterprise Discovery to Strategic Analysis",
-      "description": "Enterprise Discovery establishes an integrated understanding of the organisation. This understanding becomes the foundation for strategic analysis, helping identify knowledge gaps, validate assumptions and develop comprehensive strategic inputs for strategy definition.",
-      "points": [
-        {
-          "heading": "Enterprise Discovery",
-          "text": "Discover the organisation's strategic knowledge, supporting evidence and enterprise intelligence across all key business domains."
-        },
-        {
-          "heading": "Integrated Enterprise View",
-          "text": "Bring together the findings from each discovery domain to develop a holistic understanding of how the enterprise creates value, operates and executes its strategy."
-        },
-        {
-          "heading": "Strategic Analysis",
-          "text": "Use structured analysis techniques such as SWOT, PESTEL, market analysis, competitor analysis, customer insights, technology trends, financial analysis and risk assessment to validate discoveries, identify gaps and strengthen strategic understanding."
-        },
-        {
-          "heading": "Comprehensive Strategic Inputs",
-          "text": "The combination of Enterprise Discovery and Strategic Analysis produces comprehensive strategic inputs that provide a strong foundation for Strategy Definition."
-        }
-      ],
-      "footer": "Enterprise Discovery provides the foundation. Strategic Analysis strengthens that foundation. Together they create the strategic inputs required for effective strategy definition.",
-      "facilitator_notes": "Explain that Enterprise Discovery focuses on understanding the organisation as it exists today. Strategic Analysis then tests, validates and enriches that understanding using recognised strategic frameworks and external insights. The outcome is a robust set of strategic inputs that enable informed strategy definition."
+  "id": "s110",
+  "type": "keypoints",
+  "title": "From Enterprise Discovery to Strategic Analysis",
+  "points": [
+    {
+      "heading": "Enterprise Discovery",
+      "text": "Enterprise Discovery establishes an integrated understanding of the organisation. It discovers the organisation's strategic knowledge, supporting evidence and enterprise intelligence across all key business domains."
     },
+    {
+      "heading": "Integrated Enterprise View",
+      "text": "Bring together the findings from each discovery domain to develop a holistic understanding of how the enterprise creates value, operates and executes its strategy."
+    },
+    {
+      "heading": "Strategic Analysis",
+      "text": "Use structured analysis techniques such as SWOT, PESTEL, market analysis, competitor analysis, customer insights, technology trends, financial analysis and risk assessment to validate discoveries, identify knowledge gaps, test assumptions and strengthen strategic understanding."
+    },
+    {
+      "heading": "Comprehensive Strategic Inputs",
+      "text": "The combination of Enterprise Discovery and Strategic Analysis produces comprehensive strategic inputs that provide a strong foundation for Strategy Definition. Enterprise Discovery provides the foundation. Strategic Analysis strengthens that foundation. Together they create the strategic inputs required for effective strategy definition."
+    }
+  ],
+  "facilitator_notes": "Explain that Enterprise Discovery focuses on understanding the organisation as it exists today. Strategic Analysis then tests, validates and enriches that understanding using recognised strategic frameworks and external insights. The outcome is a robust set of strategic inputs that enable informed strategy definition."
+},
     {
       "id": "s111",
       "type": "image",
